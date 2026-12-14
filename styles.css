@@ -143,21 +143,15 @@ a { color: inherit; text-decoration: none; }
 .drawer[hidden] { display: none; }
 .drawer-socials { display: flex; gap: 0.55rem; }
 
-/* Světlý rámovaný Hero */
-.hero-wrap {
-  padding: 24px 0 40px;
-  background: linear-gradient(180deg, #ffffff 0%, var(--foam) 100%);
-}
-.hero-stage {
+/* Full-page Hero */
+.hero {
   position: relative;
-  border-radius: 28px;
-  overflow: hidden;
-  min-height: 580px;
+  min-height: calc(100svh - 76px);
   display: flex;
   align-items: center;
-  padding: 72px clamp(1.5rem, 5vw, 4.5rem) 96px;
+  padding: 56px 0 44px;
+  overflow: hidden;
   background: var(--green-deep);
-  box-shadow: var(--shadow);
 }
 .hero-bg { position: absolute; inset: 0; z-index: 0; }
 .hero-slide {
@@ -175,18 +169,25 @@ a { color: inherit; text-decoration: none; }
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(100deg, rgba(10, 54, 38, 0.9) 0%, rgba(15, 76, 54, 0.68) 54%, rgba(10, 54, 38, 0.34) 100%),
-    linear-gradient(180deg, rgba(10, 54, 38, 0.16) 0%, rgba(10, 54, 38, 0.52) 100%);
+    linear-gradient(100deg, rgba(10, 54, 38, 0.9) 0%, rgba(15, 76, 54, 0.68) 54%, rgba(10, 54, 38, 0.36) 100%),
+    linear-gradient(180deg, rgba(10, 54, 38, 0.22) 0%, rgba(10, 54, 38, 0.14) 55%, rgba(10, 54, 38, 0.72) 100%);
 }
-.hero-content {
+.hero-inner {
   position: relative;
   z-index: 2;
-  max-width: 680px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2.75rem;
+}
+.hero-content {
+  max-width: 720px;
   color: #ffffff;
 }
 .hero-content h1 {
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 6vw, 4.9rem);
+  font-size: clamp(2.9rem, 5.8vw, 4.9rem);
   font-weight: 800;
   line-height: 1.02;
   letter-spacing: -0.03em;
@@ -196,22 +197,20 @@ a { color: inherit; text-decoration: none; }
 .hero-lead {
   font-size: 1.06rem;
   color: #e4efe9;
-  margin: 0 0 2rem;
-  max-width: 54ch;
+  margin: 0 0 1.85rem;
+  max-width: 56ch;
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
 
-/* Plovoucí bílá karta metrik pod Hero */
+/* Světlá 3-sloupcová karta metrik uvnitř Hero */
 .hero-stats-card {
-  position: relative;
-  z-index: 4;
-  margin: -44px auto 0;
-  width: min(1060px, calc(100% - 2rem));
-  background: #ffffff;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  padding: 1.35rem 1.8rem;
-  box-shadow: var(--shadow);
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 18px;
+  padding: 1.2rem 1.75rem;
+  box-shadow: 0 18px 42px rgba(6, 30, 21, 0.28);
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.25rem;
@@ -747,7 +746,7 @@ h2 {
   .story-card-lead, .games-strip, .catering-grid, .contact-grid { grid-template-columns: 1fr; }
   .games-pills { justify-content: flex-start; }
   .items-grid { grid-template-columns: 1fr; }
-  .hero-stats-card { grid-template-columns: 1fr; margin-top: 1rem; width: 100%; }
+  .hero-stats-card { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
   body { padding-bottom: 54px; }
@@ -756,6 +755,6 @@ h2 {
   .story-cards { grid-template-columns: 1fr; }
   .story-card-lead { grid-column: span 1; }
   .choice-grid, .form-row { grid-template-columns: 1fr; }
-  .hero-stage { min-height: 480px; padding: 48px 1.5rem 56px; border-radius: 20px; }
+  .hero { padding: 40px 0 36px; min-height: calc(100svh - 76px); }
   .mobile-bar { display: grid; }
 }

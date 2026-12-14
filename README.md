@@ -1,6 +1,6 @@
-# Pivnice Pizza POKR — Verze 2 (Znojemská Poctivost)
+# Pivnice Pizza POKR — Verze 2 (Čistá Hladinka — Světlá minimalistická)
 
-Světlý, přívětivý bistro & pivnice editorial koncept v teplých přírodních tónech (krémová, pivovarská zelená, cihlová terakota). Zdůrazňuje čerstvou rekonstrukci, ocenění **Hvězda sládků**, přehlednou filtrovatelnou nabídku (pivo, pizza, burgery, řízky, fokáče), balíčky pro oslavy & catering a herní zázemí (kulečník, šipky, fotbálek).
+Světlejší, vzdušná moderní interpretace znojemské pivnice v barvách **Pilsner Urquell** (čistá bílá, jemná pěnová krémová, lahvově zelená, červené a zlaté akcenty) s minimalistickými bezpatkovými fonty (`Outfit` + `Inter`) a kompletním reálným jídelním i nápojovým lístkem POKR.
 
 - **Web / Projekt:** `pivnicepizzapokr.cz`
 - **Nasazení:** Statický web připravený k okamžitému nasazení na Vercel.
